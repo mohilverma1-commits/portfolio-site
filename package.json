@@ -1,0 +1,11 @@
+{
+  "name": "mohil-verma-portfolio",
+  "version": "1.0.0",
+  "description": "Mohil Verma — Growth PM portfolio (static site)",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
